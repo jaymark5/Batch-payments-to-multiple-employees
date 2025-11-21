@@ -151,7 +151,6 @@
         err-value (err err-value)
     )
 )
-
 ;; Withdraw remaining contract balance (owner only)
 (define-public (withdraw-balance (amount uint) (recipient principal))
     (begin
