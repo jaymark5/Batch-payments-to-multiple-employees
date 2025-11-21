@@ -86,7 +86,6 @@
         )
     )
 )
-
 ;; Single payment helper
 (define-private (process-single-payment (payment {recipient: principal, amount: uint}))
     (let (
