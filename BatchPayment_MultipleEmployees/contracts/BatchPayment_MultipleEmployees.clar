@@ -105,7 +105,6 @@
         )
     )
 )
-
 ;; Batch payment to multiple employees
 (define-public (batch-payment (payments (list 50 {recipient: principal, amount: uint})))
     (let (
