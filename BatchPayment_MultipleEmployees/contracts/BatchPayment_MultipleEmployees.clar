@@ -75,7 +75,6 @@
         (ok (map-set employees employee {active: true, total-received: u0}))
     )
 )
-
 ;; Deactivate employee
 (define-public (deactivate-employee (employee principal))
     (begin
