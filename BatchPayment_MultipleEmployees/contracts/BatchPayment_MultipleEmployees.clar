@@ -58,7 +58,6 @@
         (ok (map-set authorized-managers manager true))
     )
 )
-
 ;; Remove payroll manager
 (define-public (remove-manager (manager principal))
     (begin
