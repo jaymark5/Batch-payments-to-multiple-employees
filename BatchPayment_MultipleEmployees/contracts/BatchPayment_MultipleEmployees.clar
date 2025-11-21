@@ -50,7 +50,6 @@
 )
 
 ;; Public Functions
-
 ;; Add authorized payroll manager
 (define-public (add-manager (manager principal))
     (begin
