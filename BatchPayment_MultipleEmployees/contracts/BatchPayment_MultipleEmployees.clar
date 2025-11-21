@@ -136,7 +136,6 @@
         )
     )
 )
-
 ;; Helper function to get amount from payment tuple
 (define-private (get-amount (payment {recipient: principal, amount: uint}))
     (get amount payment)
